@@ -1,6 +1,6 @@
 'use client';
 
-import { MedicineBoxOutlined } from '@ant-design/icons';
+import { Pill } from 'lucide-react';
 
 export default function LeftComponent() {
   return (
@@ -8,7 +8,7 @@ export default function LeftComponent() {
       <div className='max-w-md'>
         <div className='flex items-center gap-4 mb-8'>
           <div className='w-16 h-16 rounded-2xl bg-white/20 flex items-center justify-center'>
-            <MedicineBoxOutlined className='text-4xl' />
+            <Pill className='text-4xl' />
           </div>
 
           <div>
