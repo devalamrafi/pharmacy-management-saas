@@ -6,7 +6,7 @@ import { logout } from '@/src/store/slices/authSlice'
 import { removeTokens } from '@/src/lib/auth'
 import { Button } from '@/src/components/ui/button'
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/src/components/ui/dropdown-menu'
-import { LogOut, Settings, User } from 'lucide-react'
+import { LogOut, Settings, User, UserCircle, UserCircle2, UserCircleIcon } from 'lucide-react'
 import type { AppDispatch, RootState } from '@/src/store'
 
 export default function Header() {
@@ -23,15 +23,15 @@ export default function Header() {
   return (
     <header className="bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between">
       <div className="flex items-center gap-4">
-        <h2 className="text-xl font-semibold text-slate-900">Pharmacy Manager</h2>
+        
       </div>
 
       <div className="flex items-center gap-4">
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
-            <Button variant="ghost" size="icon" className="rounded-full">
-              <User className="h-5 w-5" />
-            </Button>
+            
+              <User size={20} />
+            
           </DropdownMenuTrigger>
           <DropdownMenuContent align="end" className="w-48">
             <div className="px-2 py-2 text-sm">
