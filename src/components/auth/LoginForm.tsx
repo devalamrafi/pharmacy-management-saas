@@ -1,12 +1,9 @@
 'use client';
 
-import {
-  LockOutlined,
-  MailOutlined,
-  MedicineBoxOutlined,
-} from '@ant-design/icons';
+
 
 import { Button, Checkbox, Form, Input } from 'antd';
+import { Lock, Mail, Pill } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { toast } from 'sonner';
@@ -35,7 +32,7 @@ export default function LoginForm() {
       <div className='w-full max-w-md bg-white rounded-3xl shadow-xl p-8'>
         <div className='text-center mb-8'>
           <div className='w-16 h-16 mx-auto rounded-2xl bg-emerald-100 flex items-center justify-center mb-4'>
-            <MedicineBoxOutlined className='text-3xl text-emerald-600' />
+            <Pill className='text-3xl text-emerald-600' />
           </div>
 
           <h2 className='text-3xl font-bold text-gray-800'>
@@ -63,7 +60,7 @@ export default function LoginForm() {
             ]}
           >
             <Input
-              prefix={<MailOutlined />}
+              prefix={<Mail />}
               placeholder='Enter your email'
               className='rounded-xl py-2'
             />
@@ -80,7 +77,7 @@ export default function LoginForm() {
             ]}
           >
             <Input.Password
-              prefix={<LockOutlined />}
+              prefix={<Lock />}
               placeholder='Enter your password'
               className='rounded-xl py-2'
             />
